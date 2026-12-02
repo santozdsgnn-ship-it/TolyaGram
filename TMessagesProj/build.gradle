@@ -33,7 +33,7 @@ repositories {
     google()
     // PrimeGram: AliuHook, the in-process method hooking used by the plugin engine. Published
     // only here - it is not on Maven Central.
-    maven { url 'https://maven.aliucord.com/releases' }
+    // maven { url 'https://maven.aliucord.com/releases' }
 }
 
 configurations {
@@ -80,7 +80,7 @@ dependencies {
     // there works here without knowing anything changed. Supports Android 5 through 15 on all
     // four ABIs; where it cannot initialise, hooking is simply unavailable and the rest of the
     // client is untouched.
-    implementation 'com.aliucord:Aliuhook:1.1.4'
+    // implementation 'com.aliucord:Aliuhook:1.1.4'
     // PrimeGram: MVEL for HookFilter.Condition() - the same engine exteraGram itself evaluates
     // plugin condition expressions with, so a condition string a plugin author wrote for
     // exteraGram means the same thing here.
